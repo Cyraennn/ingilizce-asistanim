@@ -50,3 +50,7 @@ app.*.map.json
 
 # Derlenen APK çıktıları
 /dist/
+.openrouter_anahtar
+.google_anahtar
+*.apk
+dist/
