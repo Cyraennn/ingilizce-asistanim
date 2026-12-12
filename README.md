@@ -1,5 +1,8 @@
 # İngilizce Asistanım — English Tutor
 
+<p><img src="../docs/mockups/en1.png" width="230" alt="Chat"> <img src="../docs/mockups/en2.png" width="230" alt="Scenarios"></p>
+<sub>UI mockup · arayüz çizimi</sub>
+
 AI English speaking coach for Turkish learners, adapted to CEFR level (A1–C2).
 
 **Tabs**
